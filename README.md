@@ -201,7 +201,7 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.current` | integer |  |
 | `pagination.other_pages` | any[] |  |
 | `pagination.has_next_page` | boolean |  |
@@ -216,13 +216,13 @@ Example response from the API reference, abridged — real values depend on the 
 | `search_parameters` | object |  |
 | `search_parameters.q` | string |  |
 | `search_parameters.cc` | string |  |
-| `search_parameters.lat` | object |  |
-| `search_parameters.lon` | object |  |
+| `search_parameters.lat` | null |  |
+| `search_parameters.lon` | null |  |
 | `search_parameters.mkt` | string |  |
-| `search_parameters.num` | object |  |
+| `search_parameters.num` | null |  |
 | `search_parameters.page` | integer |  |
 | `search_parameters.engine` | string |  |
-| `search_parameters.location` | object |  |
+| `search_parameters.location` | null |  |
 | `search_parameters.bing_domain` | string |  |
 | `search_information` | object |  |
 
