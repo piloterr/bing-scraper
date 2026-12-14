@@ -72,7 +72,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/bing/search",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "openai",
+        "query": "artificial intelligence news 2024",
     },
     timeout=120,
 )
@@ -96,17 +96,17 @@ type BingSearch = {
     link?: string;
     title?: string;
     domain?: string;
-    snippet?: string;
+    snippet?: unknown;
     position?: number;
     displayed_link?: string;
-    snippet_matched?: string[];
+    snippet_matched?: unknown[];
   }[];
   search_parameters?: {
     q?: string;
-    cc?: string;
+    cc?: unknown;
     lat?: unknown;
     lon?: unknown;
-    mkt?: string;
+    mkt?: unknown;
     num?: unknown;
     page?: number;
     engine?: string;
@@ -119,7 +119,7 @@ type BingSearch = {
 };
 
 const params = new URLSearchParams({
-  "query": "openai",
+  "query": "artificial intelligence news 2024",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/bing/search?${params}`, {
@@ -140,7 +140,7 @@ POST https://api.piloterr.com/v2/bing/search
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "openai"}
+{"query": "artificial intelligence news 2024"}
 ```
 </details>
 
@@ -158,32 +158,30 @@ Example response from the API reference, abridged — real values depend on the 
   },
   "organic_results": [
     {
-      "link": "https://openai.com/",
-      "title": "OpenAI",
-      "domain": "openai.com",
-      "snippet": "OpenAI is an AI research and deployment company.",
+      "link": "https://en.m.wikipedia.org/wiki/Artificial_intelligence",
+      "title": "Artificial intelligence - Wikipedia",
+      "domain": "en.m.wikipedia.org",
+      "snippet": null,
       "position": 1,
-      "displayed_link": "https://openai.com",
-      "snippet_matched": [
-        "openai"
-      ]
+      "displayed_link": "https://en.m.wikipedia.org › wiki ›Artificial_intelligence",
+      "snippet_matched": []
     },
     {
-      "link": "https://platform.openai.com/docs",
-      "title": "OpenAI API documentation",
-      "domain": "platform.openai.com",
-      "snippet": "Guides and the API reference for the OpenAI platform.",
+      "link": "https://www.britannica.com/technology/artificial-intelligence",
+      "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+      "domain": "britannica.com",
+      "snippet": null,
       "position": 2,
-      "displayed_link": "https://platform.openai.com › docs",
+      "displayed_link": "https://www.britannica.com › technology ›artificial-intelligence",
       "snippet_matched": []
     }
   ],
   "search_parameters": {
-    "q": "openai",
-    "cc": "us",
+    "q": "artificial intelligence",
+    "cc": null,
     "lat": null,
     "lon": null,
-    "mkt": "en-US",
+    "mkt": null,
     "num": null,
     "page": 1,
     "engine": "bing",
@@ -209,16 +207,16 @@ Example response from the API reference, abridged — real values depend on the 
 | `organic_results[].link` | string |  |
 | `organic_results[].title` | string |  |
 | `organic_results[].domain` | string |  |
-| `organic_results[].snippet` | string |  |
+| `organic_results[].snippet` | null |  |
 | `organic_results[].position` | integer |  |
 | `organic_results[].displayed_link` | string |  |
-| `organic_results[].snippet_matched` | string[] |  |
+| `organic_results[].snippet_matched` | any[] |  |
 | `search_parameters` | object |  |
 | `search_parameters.q` | string |  |
-| `search_parameters.cc` | string |  |
+| `search_parameters.cc` | null |  |
 | `search_parameters.lat` | null |  |
 | `search_parameters.lon` | null |  |
-| `search_parameters.mkt` | string |  |
+| `search_parameters.mkt` | null |  |
 | `search_parameters.num` | null |  |
 | `search_parameters.page` | integer |  |
 | `search_parameters.engine` | string |  |
