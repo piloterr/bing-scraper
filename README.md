@@ -14,7 +14,7 @@ Use it for SEO rank tracking, SERP monitoring, ad intelligence, market research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Bing Search API](#bing-search-api) | `/v2/bing/search` | 1 | Scrape real-time Bing search results with full control over location, language, and pagination. |
+| [Bing Search API](#bing-search-api) | `/v2/bing/search` | 100 | Scrape real-time Bing search results with full control over location, language, and pagination. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Scrape real-time Bing search results with full control over location, language, and pagination.
 
-`GET | POST https://api.piloterr.com/v2/bing/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bing/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -266,7 +266,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bing/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bing/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Bing API return?
 
